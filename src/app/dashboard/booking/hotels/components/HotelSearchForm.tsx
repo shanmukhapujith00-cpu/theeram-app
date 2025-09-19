@@ -13,7 +13,7 @@ import {
 import { cn } from '@/lib/utils';
 import { CalendarIcon } from 'lucide-react';
 import { addDays, format } from 'date-fns';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { DateRange } from 'react-day-picker';
 import {
   Select,
@@ -24,10 +24,14 @@ import {
 } from '@/components/ui/select';
 
 export function HotelSearchForm() {
-  const [date, setDate] = useState<DateRange | undefined>({
-    from: new Date(),
-    to: addDays(new Date(), 4),
-  });
+  const [date, setDate] = useState<DateRange | undefined>(undefined);
+
+  useEffect(() => {
+    setDate({
+      from: new Date(),
+      to: addDays(new Date(), 4),
+    });
+  }, []);
 
   return (
     <Card>

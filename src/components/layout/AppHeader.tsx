@@ -1,11 +1,12 @@
 'use client';
 
-import { Search } from 'lucide-react';
-
+import { Map, Search } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { SosButton } from '../SosButton';
-import { Button } from '../ui/button';
+import { WorldMap } from '../WorldMap';
 
 export function AppHeader() {
   return (
@@ -23,6 +24,26 @@ export function AppHeader() {
           </div>
         </form>
       </div>
+      <Dialog>
+        <DialogTrigger asChild>
+          <Button
+            variant="outline"
+            size="icon"
+            className="h-9 w-9"
+          >
+            <Map className="h-4 w-4" />
+            <span className="sr-only">Open Map</span>
+          </Button>
+        </DialogTrigger>
+        <DialogContent className="max-w-3xl h-3/4 flex flex-col">
+          <DialogHeader>
+            <DialogTitle>World Map</DialogTitle>
+          </DialogHeader>
+          <div className="flex-1">
+            <WorldMap />
+          </div>
+        </DialogContent>
+      </Dialog>
       <SosButton />
     </header>
   );

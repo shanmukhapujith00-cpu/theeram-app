@@ -30,6 +30,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  webpack: (config, { isServer }) => {
+    // This is to make Leaflet work with Next.js
+    if (isServer) {
+      config.externals.push('leaflet');
+    }
+    return config;
+  }
 };
 
 export default nextConfig;

@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hotel-1",
+      "description": "Modern hotel exterior with glass facade",
+      "imageUrl": "https://picsum.photos/seed/h1/600/400",
+      "imageHint": "hotel exterior"
+    },
+    {
+      "id": "hotel-2",
+      "description": "Luxury hotel resort pool area at twilight",
+      "imageUrl": "https://picsum.photos/seed/h2/600/400",
+      "imageHint": "hotel resort"
+    },
+    {
+      "id": "hotel-3",
+      "description": "Boutique hotel entrance with charming decor",
+      "imageUrl": "https://picsum.photos/seed/h3/600/400",
+      "imageHint": "hotel entrance"
+    },
+    {
+      "id": "hotel-4",
+      "description": "Cozy hotel room with a city view",
+      "imageUrl": "https://picsum.photos/seed/h4/600/400",
+      "imageHint": "hotel room"
+    }
+  ]
 }

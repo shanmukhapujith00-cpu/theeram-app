@@ -11,10 +11,6 @@ const ICON = icon({
 });
 
 export function WorldMap() {
-  if (typeof window === 'undefined') {
-    return null;
-  }
-
   const mapboxAccessToken = process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN;
 
   if (!mapboxAccessToken || mapboxAccessToken === 'YOUR_MAPBOX_ACCESS_TOKEN_HERE') {

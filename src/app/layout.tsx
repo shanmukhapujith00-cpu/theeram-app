@@ -11,7 +11,7 @@ const ptSans = PT_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'TravelWise Companion',
+  title: 'theeram',
   description: 'Your smart travel partner.',
 };
 

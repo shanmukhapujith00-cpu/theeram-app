@@ -10,7 +10,7 @@ export default function LoginPage() {
         <div className="mb-8 flex flex-col items-center">
           <MountainSnow className="h-12 w-12 text-primary" />
           <h1 className="mt-4 text-3xl font-bold text-primary">
-            TravelWise Companion
+            theeram
           </h1>
           <p className="text-muted-foreground">Your smart travel partner</p>
         </div>

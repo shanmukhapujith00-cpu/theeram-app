@@ -11,7 +11,7 @@ const ptSans = PT_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'theeram',
+  title: 'Theeram',
   description: 'Your smart travel partner.',
 };
 

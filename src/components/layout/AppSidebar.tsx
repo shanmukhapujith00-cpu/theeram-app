@@ -49,7 +49,7 @@ export function AppSidebar() {
         >
           <MountainSnow className="h-6 w-6" />
           <span className="group-data-[collapsible=icon]:hidden">
-            theeram
+            Theeram
           </span>
         </Link>
       </SidebarHeader>

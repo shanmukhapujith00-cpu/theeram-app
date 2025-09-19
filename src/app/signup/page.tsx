@@ -11,7 +11,7 @@ export default function SignupPage() {
           <h1 className="mt-4 text-3xl font-bold text-primary">
             Create an Account
           </h1>
-          <p className="text-muted-foreground">Join theeram</p>
+          <p className="text-muted-foreground">Join Theeram</p>
         </div>
         <SignUpForm />
         <p className="mt-4 text-center text-sm text-muted-foreground">

@@ -20,15 +20,6 @@ export function WorldMap() {
     setIsClient(true);
   }, []);
 
-  useEffect(() => {
-    return () => {
-      if (mapRef.current) {
-        mapRef.current.remove();
-        mapRef.current = null;
-      }
-    };
-  }, []);
-
   if (
     !mapboxAccessToken ||
     mapboxAccessToken === 'YOUR_MAPBOX_ACCESS_TOKEN_HERE'
@@ -58,6 +49,9 @@ export function WorldMap() {
           scrollWheelZoom={true}
           style={{ height: '100%', width: '100%' }}
           whenCreated={(mapInstance) => {
+            if (mapRef.current) {
+                mapRef.current.remove();
+            }
             mapRef.current = mapInstance;
           }}
         >

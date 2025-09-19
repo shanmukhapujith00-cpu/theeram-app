@@ -46,7 +46,7 @@ export default function HotelBookingPage() {
               </CardContent>
               <CardFooter className="flex items-center justify-between bg-secondary/50 p-4">
                 <div>
-                  <p className="text-lg font-bold">${hotel.price}</p>
+                  <p className="text-lg font-bold">₹{hotel.price}</p>
                   <p className="text-xs text-muted-foreground">/ night</p>
                 </div>
                 <Button>Book Now</Button>

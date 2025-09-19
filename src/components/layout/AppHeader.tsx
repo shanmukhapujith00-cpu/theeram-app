@@ -6,7 +6,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { Input } from '@/components/ui/input';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { SosButton } from '../SosButton';
-import { WorldMap } from '../WorldMap';
+import { DynamicWorldMap } from '../DynamicWorldMap';
 
 export function AppHeader() {
   return (
@@ -40,7 +40,7 @@ export function AppHeader() {
             <DialogTitle>World Map</DialogTitle>
           </DialogHeader>
           <div className="flex-1">
-            <WorldMap />
+            <DynamicWorldMap />
           </div>
         </DialogContent>
       </Dialog>
